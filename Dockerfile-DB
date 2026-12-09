@@ -1,0 +1,5 @@
+FROM mysql:8.0
+
+COPY gym.sql /docker-entrypoint-initdb.d/01-gym.sql
+
+EXPOSE 3306
